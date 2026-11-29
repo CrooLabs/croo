@@ -2,6 +2,15 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.37 - 29 November 2026
+
+<!-- release_id: croo-1137-R1 -->
+
+- Telegram can notify you when an agent is blocked. Enable alerts globally, by project, or per agent. They’re off by default and never answer or approve prompts.
+- When Claude reports a safeguard model switch, the agent header and Gamma show the new model. Power Through explains when a partial file preview prevents approval.
+- Assignment details stand out in the sidebar, and a new interactive tip shows how to use them. Hide or show markers without losing notes or drafts. Your preference survives reload; the mobile menu stays available.
+- AGY quota timers now recognize days as well as hours and minutes. For Orchestrator, Croo shows the requested workflow separately from the model and effort AGY reports.
+
 ## v1.1.35 - 26 November 2026
 
 <!-- release_id: croo-1135-R1 -->
