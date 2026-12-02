@@ -2,6 +2,26 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.40 - 2 December 2026
+
+<!-- release_id: croo-1140-R1 -->
+
+- **First-run tip:** Meet Gamma for conversation and Echo for the native terminal. Both show the same agent session.
+
+- **Telegram approvals:** With phone actions enabled, allow an OpenCode request once or decline it in a verified private chat. Requests answered in Croo close on the phone; other blockers stay in Croo.
+
+- **Safer pasting:** If Croo can’t confirm a paste, it stops without pressing Enter or retrying. Claude overwrites that need a full preview stay in Echo.
+
+- **Playground prototype:** In Event Window, ask a same-project Codex agent about five example closing prices, review its reply, and choose whether to apply its sourced annotation. Enable agent visits in Project Settings; see the authoring guide for the example.
+
+- **Complete Gamma replies:** Gamma recovers missing text after a long selection or interrupted redraw. If it can’t refresh, it tells you.
+
+- **Mobile navigation:** Home Screen controls stay below the status bar. The agent picker and other menus keep the first and last items reachable at any Croo zoom.
+
+- **Draft recovery:** Reloading the same tab preserves your draft and cursor. A brief disconnect keeps your agent in view. If the session changed or can’t be verified, Croo asks before restoring. Nothing sends automatically.
+
+- **Voice recovery:** Tap to talk keeps recordings on your device and retries when transcription is available. Text returns to the same agent as an unsent draft, with status, Retry and Discard beside the mic.
+
 ## v1.1.37 - 29 November 2026
 
 <!-- release_id: croo-1137-R1 -->
