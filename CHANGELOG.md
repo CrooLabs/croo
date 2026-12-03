@@ -2,6 +2,15 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.41 - 3 December 2026
+
+<!-- release_id: croo-1141-R1 -->
+
+Ask a named agent from Playground
+
+- Enable an installed app for the projects you choose. Review the agent, question and snapshot before sending, then read the answer inside the app or continue in that agent's pane.
+- App authors can use the same interface for chart data, selected text or another snapshot. Local AI remains a separate choice; reconnecting checks the answer without resending the question.
+
 ## v1.1.40 - 2 December 2026
 
 <!-- release_id: croo-1140-R1 -->
