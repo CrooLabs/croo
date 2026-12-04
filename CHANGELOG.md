@@ -2,6 +2,20 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.43 - 4 December 2026
+
+<!-- release_id: croo-1143-R1 -->
+
+Playground follow-ups, Fleet and message delivery
+
+- Manage Playground access per app in Project Settings. Apps remember your last eligible agent.
+- Send a Playground question with one click. Follow up in the same conversation without sharing the snapshot again.
+- See what the app shows now, compare it with what you last shared, and continue in the named agent's pane.
+- Telegram delivers files from one album together, in order, and reports partial deliveries.
+- Fleet can hide long-idle agents without removing them from the roster. The filter is off by default.
+- Messages reach Codex 0.174.0 agents again. Croo recognises the new message box without treating an approval prompt as a place to type.
+- Grok command approvals with an edit-pattern hint now show Allow once and Deny in Chat, including Git-guidance acknowledgements.
+
 ## v1.1.41 - 3 December 2026
 
 <!-- release_id: croo-1141-R1 -->
