@@ -2,6 +2,20 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.45 - 5 December 2026
+
+<!-- release_id: croo-1145-R1 -->
+
+Passage reader and Playground follow-ups
+
+- Try Passage reader in Playground: ask an agent to compare two trails using the app's data, see the answer in the app, and ask a follow-up. The authoring guide shows how to build your own.
+- Preview exactly what a Playground app will share. If the view changes, the preview updates; if it stays the same, a follow-up needs only the new question.
+- On smaller screens, the preview stays open and Send stays within reach. If Croo asks you to refresh your session, supported apps can restore the unsent question for the same agent without sending it.
+- Fleet uses an icon instead of a clipped hidden-agent count. The menu still controls which agents appear.
+- Choose Top to type just below the agent header, or keep the input at the bottom. Croo remembers the choice in this browser.
+- Stats reads usage without typing into Claude or Codex panes. For newer Claude builds, Croo shows the reported context percentage or leaves it unknown.
+- Croo holds back input on AGY's Rewind screens so it doesn't overwrite a recalled draft.
+
 ## v1.1.43 - 4 December 2026
 
 <!-- release_id: croo-1143-R1 -->
