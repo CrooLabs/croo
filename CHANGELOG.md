@@ -2,6 +2,19 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.46 - 8 December 2026
+
+<!-- release_id: croo-1146-R1 -->
+
+Playground access and resource monitoring
+
+- Diagnose remote Playground access with `croo web access`; repair a missing credential with `croo web access --repair`.
+- Send a two-way discussion reply from a file without deleting it.
+- Croo Web checks daily for engine updates and shows when a check fails.
+- Updates offers Croo first, then verified engine versions. Newer engines remain usable.
+- Updates tells you when an AGY model notice needs dismissing.
+- The resource monitor uses the configured runtime after restart and stays visible if readings are unavailable.
+
 ## v1.1.45 - 5 December 2026
 
 <!-- release_id: croo-1145-R1 -->
