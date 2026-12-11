@@ -2,6 +2,18 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.47 - 11 December 2026
+
+<!-- release_id: croo-1147-R1 -->
+
+Croo v1.1.47
+
+- Ask an agent inside a Playground app. The next question picks up a changed view. Passage Reader demonstrates references and suggested highlights with Preview, Apply and Undo.
+- Switch between Mobile and Full with one tap under Display. Reset restores automatic detection.
+- On slow connections, the open pane loads first and offers Retry if it stalls.
+- Grok web-fetch approvals now work in Croo. Claude's model picker and Ctrl-C hint are fixed. OpenCode clarifies model selection and distinguishes sent approvals from confirmed ones.
+- Event Window is now a developer example, not a menu item.
+
 ## v1.1.46 - 8 December 2026
 
 <!-- release_id: croo-1146-R1 -->
