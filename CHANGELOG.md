@@ -2,6 +2,20 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.50 - 13 December 2026
+
+<!-- release_id: croo-1150-R1 -->
+
+Croo v1.1.50
+
+- Add, edit or remove Assistant prompt buttons for this installation.
+- Preview affected ticket counts before retiring or restoring Work Map streams.
+- Start two-agent discussions on a tablet from the full interface.
+- Choose GPT-6.3 Astra when your installed Codex lists it.
+- Claude approvals recognise newer hint text and keep choices together. Usage meters can show partial weekly readings.
+- Telegram offers Allow once or Deny when Croo can match a Claude approval to your message.
+- OpenCode labels the source of its model selection and rejects stale effort choices. AGY shows remaining counts without converting them to percentages.
+
 ## v1.1.47 - 11 December 2026
 
 <!-- release_id: croo-1147-R1 -->
