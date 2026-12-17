@@ -2,6 +2,18 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.55 - 17 December 2026
+
+<!-- release_id: croo-1155-R1 -->
+
+Croo v1.1.55
+
+- Search files, mail, discussions, consensus documents and Work Map tickets from the header. Filter by project, agent, source or date, then return to your results after opening a match.
+- **Manage archive** previews older inbox items, closed discussions and completed streams by project. Archive or retire eligible items in bulk, and restore them later without deleting anything.
+- The local Assistant keeps the current conversation together. Ask a follow-up, use a saved prompt or clear the conversation.
+- The discussion picker scrolls while keeping its action buttons in reach. Work Map filters now look consistent. Tap the pulsing dot in the Croo logo to start the screensaver.
+- Claude model switching and update detection now handle newer versions. Croo also distinguishes OpenCode provider errors from declined requests and improves Grok prompt and AGY quota readings.
+
 ## v1.1.50 - 13 December 2026
 
 <!-- release_id: croo-1150-R1 -->
