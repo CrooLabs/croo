@@ -2,6 +2,17 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.57 - 18 December 2026
+
+<!-- release_id: croo-1157-R1 -->
+
+Croo v1.1.57
+
+- Search Notes by title or text and return to your results.
+- Star individual Inbox and Outbox items and filter by Starred on this device.
+- Keep the Updates close button in reach on iPad, even with larger text.
+- Fix missing Grok approval buttons and avoid repeating Git guidance when resuming an acknowledged conversation.
+
 ## v1.1.55 - 17 December 2026
 
 <!-- release_id: croo-1155-R1 -->
