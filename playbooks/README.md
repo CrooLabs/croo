@@ -7,5 +7,3 @@ week → what to watch.
 - [Software](software.md)
 - Startup — coming
 - Law — coming
-
-A PDF edition of each sits alongside when available.

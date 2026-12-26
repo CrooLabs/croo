@@ -1,6 +1,6 @@
-# Support  (DRAFT 1, 2026-10-12)
+# Support
 
-*Croo Docs · 2026-10-12*
+*Croo Docs · for Croo v1.1.57*
 
 This page is for two situations: something is stuck and you've already
 tried Nova and [the emergency page](cli.md) — or Croo is running fine
@@ -16,7 +16,10 @@ sentence does it:
 
 She'll assemble what happened, when, and the details that matter, far
 more reliably than memory does. Read it, take out anything you'd
-rather keep private, and send it (below).
+rather keep private, and send it. Nova can send it for you from inside
+Croo once you've read the message and the diagnostics and said yes; if
+it can't go right away, it waits in a queue. Or send it yourself
+(below).
 
 **The workspace being down doesn't take Nova with it.** If the chat
 won't load, open a terminal and type `croo attach nova` — same Nova,
@@ -31,13 +34,14 @@ Collecting takes minutes. In your own words:
 - **What you tried** — which story from [the emergency page](cli.md),
   and where it stopped helping.
 - **The exact wording** of any error message, word for word.
-- **Your setup** — Croo version, and Mac or Ubuntu.
+- **Your setup** — Croo version, Mac or Ubuntu, and which engine the
+  agent was on.
 - **Roughly when** it happened, so we can find it from our end.
 
 ## What a report should never contain
 
-- **No passwords, tokens or key files** — we will never ask for them,
-  and a report containing one will be deleted on sight.
+- **No passwords, tokens or key files** — we will never ask for them.
+  If one slips into a report, tell us, and change it.
 - **Your conversations are yours.** If an excerpt shows the bug,
   share the excerpt — not the whole transcript. Read anything Nova
   drafts before sending; she writes for usefulness, you decide

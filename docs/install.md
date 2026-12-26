@@ -1,13 +1,6 @@
-# Install Croo  (DRAFT 1, 2026-10-12)
+# Install Croo
 
-*Croo Docs · 2026-10-12*
-
-> DRAFT NOTE (never ships): aligned to consensus s261012105445 and the
-> 2026-10-12 GO. This page describes the gated closed-beta journey —
-> activation-required first run, manifest-driven download. It must not be
-> published until that build actually ships; until then it would describe
-> behaviour that is not live. No version numbers appear anywhere on this
-> page by design — it never needs refreshing at a release cut.
+*Croo Docs · for Croo v1.1.57*
 
 Croo is installed by a coding agent, not by hand. You point an agent you
 already trust at your installation link, and it does the careful parts —
@@ -20,9 +13,11 @@ your approval email.
 
 ## What you need
 
-- The machine Croo will live on.
+- The machine Croo will live on: an Apple silicon Mac, or Ubuntu on a
+  64-bit Intel or AMD machine.
 - A coding agent on that machine — the same kind of agent Croo itself
   runs. If you're in this beta, you almost certainly have one already.
+  OpenCode can lead the install too.
 - Your personal installation link, from your approval email.
 
 ## Your link, in one paragraph
@@ -71,10 +66,13 @@ and nothing wakes up until you activate.
   is what ties the installation to you.
 - Enter the code. Done.
 
+Until you activate, there are no agents to use, Nova included. Activation
+unlocks the full beta for 90 days, on one active installation at a time.
+
 Your 90-day beta starts at your **first successful activation** — not at
 approval, not at download, not at install. Reinstalling, recovering, or
 moving to another machine keeps your original dates; nothing resets by
-reinstalling. If support has given you an activation key directly,
+reinstalling. Nothing is charged automatically when the term ends. If support has given you an activation key directly,
 there's a place to enter that too.
 
 Updates use Croo's enrolled private release channel, never your installation
@@ -93,6 +91,10 @@ support; the installation link is not an update credential.
 - **Installed, but no activation code arrives.** Check that you're
   requesting with the approved email, and check spam. Still nothing —
   write to us.
+- **Nova's setup was interrupted.** You don't need to install again.
+  Setup can be retried from where it stopped, keeping your licence. If
+  the workspace doesn't offer it, `croo onboarding retry` in a terminal
+  starts her again.
 - **You think the link leaked.** Tell us; we replace it. A replaced link
   means the old one stops working — that's the system working, not
   breaking.

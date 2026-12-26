@@ -46,11 +46,20 @@ page.)
    (never Tab / Cmd / Ctrl / Alt). A page that is not a canvas game can keep
    just the Esc part.
 
-4. **Fill the viewport** (`100vw × 100dvh`), use a dark background, and make
-   **no network requests of any kind.** A page runs inside a locked-down
-   `sandbox="allow-scripts"` frame, so every `fetch()` fails. The one way out
-   is the local AI, below, which works by messaging croo rather than making a
-   request.
+4. **Fit the frame**, including when a touch keyboard is open. Use a scrollable
+   layout for a reader or form; reserve the full viewport for a game or canvas.
+   Make the example usable offline. The frame is sandboxed with
+   `allow-scripts`; use Croo's bridges for local AI and named agents, not
+   direct requests to a model or Croo's privileged APIs.
+
+## Asking a named agent
+
+A page opened through the Playground can also put a question to one of the
+operator's agents, once the operator has allowed that app for that project.
+It works through Croo's own bridge, so a page opened by itself in a browser
+tab can't do it. The steps are in the guide inside Croo: open **Playground →
+Authoring Guide** and read "Ask a named agent: Passage Reader". Passage
+Reader, which ships with Croo, is the worked example.
 
 ## Using the local AI
 
