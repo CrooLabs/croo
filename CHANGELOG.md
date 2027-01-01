@@ -2,6 +2,21 @@
 
 Release notes for activated Croo releases, newest first.
 
+## v1.1.66 - 1 January 2027
+
+<!-- release_id: croo-1166-R1 -->
+
+Croo v1.1.66
+
+Manage up to 11 WhatsApp and Telegram connections in Croo. Name each account and choose which agents can use it.
+
+- Set access per agent and account: Off, Read only, or Read and write. Read access includes downloading attachments.
+- Send files from an agent's Outbox through WhatsApp, with an optional caption. JPEG and PNG images go as photos. Other supported files go as documents. Review group replies before sending.
+- See pending decisions in Telegram. Alerts update when you answer in Croo.
+- Scroll through multi-page PDFs in the Outbox and see when a Claude decision needs an answer in the terminal.
+- Agent menus now use shorter labels. If an AGY agent has a saved Skip override, choose Restore default permissions to return to the engine's checks at its next start. The option disappears once restored.
+- Explore 38 new Tips, including 13 walkthroughs for Connections.
+
 ## v1.1.57 - 18 December 2026
 
 <!-- release_id: croo-1157-R1 -->
